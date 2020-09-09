@@ -3,15 +3,11 @@
 3. Jeśli nie posiadasz Pythona to zainstaluj go z instalatora `python-3.8.5-webinstall.exe`.
 4. Przejdź do folderu, w którym znajdują się rozpakowane pliki i trzymając lewy shift kliknij prawy przycisk myszki.
 5. Wybierz `Otwórz linie komend tutaj`.
-6. 
-  i. Wpisz w linię komend:
-  ```
-  esptool.py --chip esp8266 --port /dev/ttyUSB0 --baud 115200 write_flash 0x200000 program.bin
-  ```
-  ii. Następnie:
-  ```
-  esptool.py --chip esp8266 --port /dev/ttyUSB0 --baud 115200 write_flash 0x200000 image.bin
-  ```
+6. Wpisz w linię komend:
+> i.
+>```esptool.py --chip esp8266 --port /dev/ttyUSB0 --baud 115200 write_flash 0x200000 program.bin```
+> ii. Następnie:
+>```esptool.py --chip esp8266 --port /dev/ttyUSB0 --baud 115200 write_flash 0x200000 image.bin```
 7. Po chwili powinna pojawić się sieć `Microradio`.
 8. Połącz się z nią używając hasła `microradio123`.
 9. Po połączeniu i wpisaniu SSID i Hasła twojego WiFi zrestartuj urządzenie.
