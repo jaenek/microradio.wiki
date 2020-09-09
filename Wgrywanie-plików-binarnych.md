@@ -11,3 +11,8 @@ a następnie:
 ```
 esptool.py --chip esp8266 --port /dev/ttyUSB0 --baud 115200 write_flash 0x200000 image.bin
 ```
+7. Po chwili powinna pojawić się sieć `Microradio`.
+8. Połącz się z nią używając hasła `microradio123`.
+9. Po połączeniu i wpisaniu SSID i Hasła twojego WiFi zrestartuj urządzenie.
+10. Tym razem powinna pojawić się sieć `Microradio - <adres ip>`. Możesz wpisać ten adres w przeglądarkę i zarządzać radiem.
+Koniec!
