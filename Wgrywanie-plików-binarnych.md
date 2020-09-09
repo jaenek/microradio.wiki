@@ -4,7 +4,7 @@
 >***WAŻNE*** Przy instalacji zaznacz, że chcesz wprowadzić zmienną środowiskową.
 4. Przejdź do folderu, w którym znajdują się rozpakowane pliki i trzymając lewy shift kliknij prawy przycisk myszki.
 5. Wybierz `Otwórz linie komend tutaj`.
-6. Sprawdź pod jakim portem znajduje się esp.
+6. Sprawdź pod jakim portem znajduje się esp w menedżerze urządzeń.
 7. Wpisz w linię komend zastępując `<port>` portem twojego esp:
  - `pip install esptool`
  - `esptool.py --chip esp8266 --port <port> --baud 115200 write_flash 0x000000 program.bin`
