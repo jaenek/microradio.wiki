@@ -7,5 +7,8 @@
 ```
 esptool.py --chip esp8266 --port /dev/ttyUSB0 --baud 115200 write_flash 0x200000 program.bin
 ```
-oraz
-```esptool.py --chip esp8266 --port /dev/ttyUSB0 --baud 115200 write_flash 0x200000 image.bin```.
+a następnie
+```
+esptool.py --chip esp8266 --port /dev/ttyUSB0 --baud 115200 write_flash 0x200000 image.bin
+```
+.
