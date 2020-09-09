@@ -11,4 +11,5 @@
 8. Połącz się z nią używając hasła `microradio123`.
 9. Po połączeniu i wpisaniu SSID i Hasła twojego WiFi **zrestartuj urządzenie**.
 10. Tym razem powinna pojawić się sieć `Microradio - <adres ip>`. Możesz wpisać ten adres w przeglądarkę i zarządzać radiem.
-Koniec!
+
+Miłego słuchania!
