@@ -11,7 +11,7 @@
  - `esptool.py --chip esp8266 --port <port> --baud 115200 write_flash 0x200000 data.bin`
 8. Po chwili powinna pojawić się sieć `Microradio`.
 9. Połącz się z nią używając hasła `microradio123`.
-10. Po połączeniu z siecią wpisz w przeglądarkę adres ip `192.168.4.1` i wprowadź SSID i Hasło twojego WiFi, a następnie **zrestartuj urządzenie**.
+10. Po połączeniu z siecią wpisz w przeglądarkę adres ip `192.168.4.1` i wprowadź SSID i Hasło twojego WiFi.
 > Kroki 9. i 10. trzeba wykonać gdy chcesz zmienić sieć WiFi.
 11. Tym razem powinna pojawić się sieć `Microradio - <adres ip>`. Możesz wpisać ten adres w przeglądarkę aby zarządzać radiem.
 
