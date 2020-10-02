@@ -1,4 +1,4 @@
-1. Pobierz paczkę zip [microradio-binaries-1.1.0.zip](https://github.com/jaenek/microradio/releases/download/1.1.0/microradio-binaries-1.1.0.zip).
+1. Pobierz paczkę zip [microradio-binaries-1.2.0.zip](https://github.com/jaenek/microradio/releases/download/1.2.0/microradio-binaries-1.2.0.zip).
 2. Rozpakuj zip.
 3. Jeśli nie posiadasz Pythona to zainstaluj go z instalatora `python-3.8.6rc1-webinstall.exe` załączonego w paczce.
 >***WAŻNE*** Przy instalacji zaznacz `Add python-3.8 to PATH`.
