@@ -1,18 +1,13 @@
-1. Pobierz paczkę zip [microradio-binaries-1.2.0.zip](https://github.com/jaenek/microradio/releases/download/1.2.0/microradio-binaries-1.2.0.zip).
-2. Rozpakuj zip.
-3. Jeśli nie posiadasz Pythona to zainstaluj go z instalatora `python-3.8.6rc1-webinstall.exe` załączonego w paczce.
->***WAŻNE*** Przy instalacji zaznacz `Add python-3.8 to PATH`.
-4. Przejdź do folderu, w którym znajdują się rozpakowane pliki i trzymając lewy shift kliknij prawy przycisk myszki.
-5. Wybierz `Otwórz tutaj okno programu PowerShell` lub `Otwórz okno polecenia tutaj`.
-6. Podłącz esp i sprawdź pod jakim portem się znajduje w menedżerze urządzeń.
-7. Wpisz w linię komend zastępując `<port>` portem twojego esp:
- - `pip install esptool`
- - `esptool.py --chip esp8266 --port <port> --baud 115200 write_flash 0x000000 program.bin`
- - `esptool.py --chip esp8266 --port <port> --baud 115200 write_flash 0x200000 data.bin`
-8. Po chwili powinna pojawić się sieć `Microradio`.
-9. Połącz się z nią używając hasła `microradio123`.
-10. Po połączeniu z siecią wpisz w przeglądarkę adres ip `192.168.4.1` i wprowadź SSID i Hasło twojego WiFi.
-> Kroki 9. i 10. trzeba wykonać gdy chcesz zmienić sieć WiFi.
-11. Tym razem powinna pojawić się sieć `Microradio - <adres ip>`. Możesz wpisać ten adres w przeglądarkę aby zarządzać radiem.
+1. Pobierz paczkę zip z plikami binarnymi [microradio-binaries-1.3.0.zip](https://github.com/jaenek/microradio/releases/download/1.3.0/microradio-binaries-1.3.0.zip) lub [microradio-binaries-1.3.0_buttons.zip](https://github.com/jaenek/microradio/releases/download/1.3.0/microradio-binaries-1.3.0_buttons.zip).
+2. Pobierz paczkę zip z programem wgrywającym [microuploader-1.0.0.zip](https://github.com/jaenek/microuploader/releases/download/1.0.0/microuploader.zip).
+3. Rozpakuj zipy.
+4. (Opcjonalnie) Wpisz SSID i hasło w pola tekstowe, wybierz rozpakowany plik data.bin i kliknij `Zmodyfikuj plik binarny`.
+5. Następnie wybierz port szeregowy, adres w zależności od wgrywanego pliku:
+  - program.bin - 0x000000
+  - data.bin - 0x200000
+6.
+  - Jeśli wykonałeś krok nr 4: pojawi się sieć Microradio - <adres ip>.
+  - Jeśli nie wykonałeś kroku nr 4: pojawi się sieć Microradio, połącz się z nią(hasło: microradio123) i zaloguj się do sieci(wyskakująca notyfikacja), po chwili pojawi się sieć Microradio - <adres ip>.
+7. Możesz wpisać adres ip otrzymany w kroku nr 6 do przeglądarki i zarządzać radiem.
 
 Miłego słuchania!
