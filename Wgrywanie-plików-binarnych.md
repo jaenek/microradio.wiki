@@ -1,6 +1,6 @@
 1. Pobierz paczkę zip z plikami binarnymi [microradio-binaries-1.3.0.zip](https://github.com/jaenek/microradio/releases/download/1.3.0/microradio-binaries-1.3.0.zip) lub [microradio-binaries-1.3.0_buttons.zip](https://github.com/jaenek/microradio/releases/download/1.3.0/microradio-binaries-1.3.0_buttons.zip).
 
-2. Pobierz paczkę zip z programem wgrywającym [microuploader-1.0.0.zip](https://github.com/jaenek/microuploader/releases/download/1.0.0/microuploader.zip).
+2. Pobierz paczkę zip z programem wgrywającym [microuploader-1.0.0.zip](https://github.com/jaenek/microuploader/releases/download/1.0.0/microuploader-1.0.0.zip).
 
 3. Rozpakuj zipy.
 
